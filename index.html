@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE Skincare — UI/UX Concept</title>
+<meta name="description" content="LUMIÈRE Skincare e-commerce website design concept by Riyadreacts.">
+<style>
+@font-face{font-family:'Montserrat';src:url('assets/Montserrat.ttf') format('truetype');font-weight:100 900}
+@font-face{font-family:'Inter';src:url('assets/Inter.ttf') format('truetype');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--purple:#3b2a8f;--purple2:#2a1e6e;--violet:#6c5ce7;--lav:#b9aef5;--ink:#171233;--paper:#f6f4ff}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--paper)}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;background:radial-gradient(1100px 620px at 78% 8%,#5a45c9 0%,var(--purple) 46%,var(--purple2) 100%);color:#fff;overflow:hidden}
+.hero::after{content:'';position:absolute;inset:-40% -10% auto auto;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(185,174,245,.35),transparent 65%)}
+.nav{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;max-width:1320px;margin:0 auto;padding:26px 40px}
+.logo{font-family:'Montserrat';font-weight:800;letter-spacing:.34em;font-size:19px;line-height:1}
+.logo small{display:block;font-size:8.5px;letter-spacing:.62em;font-weight:600;color:var(--lav);margin-top:5px}
+.menu{display:flex;gap:38px;font-size:13.5px;font-weight:500}
+.menu a{opacity:.88;padding-bottom:5px}
+.menu a.active{opacity:1;border-bottom:2px solid #fff}
+.icons{display:flex;gap:20px;align-items:center;font-size:15px}
+.icons .bag{position:relative}
+.icons .bag i{position:absolute;top:-7px;right:-9px;background:#fff;color:var(--purple);font-style:normal;font-size:9px;font-weight:800;width:15px;height:15px;border-radius:50%;display:grid;place-items:center}
+.hero-grid{position:relative;z-index:4;max-width:1320px;margin:0 auto;padding:6px 40px 0;display:grid;grid-template-columns:250px 1fr 400px;gap:24px;align-items:end;min-height:660px}
+.ghost{position:absolute;z-index:1;top:86px;left:50%;transform:translateX(-50%);font-family:'Montserrat';font-weight:900;font-size:clamp(110px,15.5vw,218px);letter-spacing:.01em;line-height:.92;color:rgba(160,145,255,.34);white-space:nowrap;pointer-events:none}
+.ghost-sub{position:absolute;z-index:1;top:calc(86px + clamp(100px,14vw,196px));right:6%;font-family:'Montserrat';font-weight:800;font-size:clamp(34px,4.4vw,62px);color:rgba(160,145,255,.5);pointer-events:none}
+.features{align-self:center;padding-bottom:70px;display:flex;flex-direction:column;gap:30px}
+.feature{display:flex;gap:14px;align-items:flex-start}
+.feature svg{flex:none;margin-top:2px}
+.feature h4{font-size:14.5px;font-weight:700}
+.feature p{font-size:12px;color:#cfc7ff;margin-top:3px;line-height:1.45}
+.portrait{position:relative;z-index:3;justify-self:center;width:min(430px,100%)}
+.portrait .arch{border-radius:999px 999px 0 0;overflow:hidden;border:1px solid rgba(255,255,255,.35);box-shadow:0 40px 90px rgba(10,4,50,.55)}
+.portrait img{width:100%;height:600px;object-fit:cover;object-position:center 18%}
+.portrait::before{content:'';position:absolute;inset:-22px;border:1px solid rgba(185,174,245,.45);border-radius:999px 999px 0 0;pointer-events:none}
+.copy{align-self:center;padding-bottom:56px}
+.eyebrow{font-size:11px;letter-spacing:.34em;font-weight:700;color:var(--lav);margin-bottom:16px}
+.copy h1{font-family:'Montserrat';font-weight:500;font-size:clamp(34px,3.4vw,48px);line-height:1.14;letter-spacing:.01em;text-transform:uppercase}
+.copy h1 b{font-weight:900;display:block}
+.copy p{margin:20px 0 28px;font-size:14.5px;line-height:1.65;color:#ddd6ff;max-width:350px}
+.cta{display:inline-flex;align-items:center;gap:14px;background:#fff;color:var(--purple2);font-weight:700;font-size:14px;padding:16px 30px;border-radius:8px;box-shadow:0 16px 34px rgba(10,4,50,.35)}
+.trust{display:flex;gap:26px;margin-top:34px}
+.trust div b{font-family:'Montserrat';font-size:20px;display:block}
+.trust div span{font-size:11px;color:#cfc7ff;letter-spacing:.06em}
+.concept-tag{position:absolute;z-index:6;left:40px;bottom:22px;background:rgba(10,4,50,.55);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-size:10px;letter-spacing:.22em;font-weight:700}
+
+/* ---------- SECTIONS ---------- */
+section{max-width:1320px;margin:0 auto;padding:88px 40px}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:42px}
+.sec-head .eyebrow{color:var(--violet)}
+.sec-head h2{font-family:'Montserrat';font-weight:800;font-size:clamp(28px,3vw,42px);line-height:1.12}
+.sec-head p{color:#5a5480;max-width:380px;font-size:14.5px;line-height:1.6}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(42,30,110,.09)}
+.card .ph{height:240px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .bd{padding:20px 22px 24px}
+.card .tag{font-size:10px;letter-spacing:.24em;font-weight:800;color:var(--violet)}
+.card h3{font-family:'Montserrat';font-size:17px;margin:8px 0 6px}
+.card p{font-size:13px;color:#5a5480;line-height:1.55}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.price{font-family:'Montserrat';font-weight:800;font-size:18px}
+.price s{color:#a49cc9;font-size:13px;font-weight:600;margin-right:6px}
+.add{background:var(--purple);color:#fff;border:0;font:700 12.5px 'Inter';padding:11px 18px;border-radius:999px;cursor:pointer}
+
+.science{background:var(--purple2);color:#fff;border-radius:36px;display:grid;grid-template-columns:1.05fr 1fr;overflow:hidden;max-width:1240px;padding:0}
+.science .ph{min-height:460px}
+.science .ph img{width:100%;height:100%;object-fit:cover}
+.science .bd{padding:64px 60px}
+.science h2{font-family:'Montserrat';font-weight:800;font-size:clamp(26px,2.8vw,38px);line-height:1.16;margin-bottom:18px}
+.science p{color:#cfc7ff;font-size:14.5px;line-height:1.7;margin-bottom:30px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stats b{font-family:'Montserrat';font-size:30px;display:block;color:#fff}
+.stats span{font-size:11.5px;color:#b9aef5;line-height:1.45;display:block;margin-top:4px}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review{background:#fff;border-radius:20px;padding:30px;box-shadow:0 14px 36px rgba(42,30,110,.09)}
+.stars{color:#f5a623;letter-spacing:3px;margin-bottom:16px}
+.review p{font-size:14.5px;line-height:1.7;color:#37315e}
+.who{display:flex;gap:14px;align-items:center;margin-top:22px}
+.avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--violet),var(--purple));color:#fff;display:grid;place-items:center;font-family:'Montserrat';font-weight:800}
+.who b{display:block;font-size:14px}
+.who span{font-size:12px;color:#8a84b3}
+
+footer{background:var(--ink);color:#cfc7ff}
+.foot{max-width:1320px;margin:0 auto;padding:70px 40px 34px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.foot .logo{color:#fff}
+.foot p{font-size:13.5px;line-height:1.7;margin-top:16px;max-width:300px}
+.foot h5{color:#fff;font-family:'Montserrat';font-size:13px;letter-spacing:.18em;margin-bottom:18px}
+.foot li{list-style:none;font-size:13.5px;margin-bottom:12px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:22px 40px;text-align:center;font-size:12px;color:#8a84b3}
+
+@media(max-width:1020px){
+  .hero-grid{grid-template-columns:1fr 380px;min-height:0}
+  .features{display:none}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:1fr}
+  .science{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+  .nav{padding:20px 22px}
+  .menu{display:none}
+  .hero-grid{grid-template-columns:1fr;padding:10px 22px 0;gap:8px}
+  .ghost{top:74px;font-size:19vw}
+  .ghost-sub{display:none}
+  .portrait{width:min(320px,86vw);order:2;margin-top:26px}
+  .portrait img{height:420px}
+  .copy{order:1;text-align:center;padding-bottom:0}
+  .copy p{margin-left:auto;margin-right:auto}
+  .trust{justify-content:center}
+  .concept-tag{left:22px;bottom:16px}
+  section{padding:60px 22px}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .products{grid-template-columns:1fr}
+  .science .bd{padding:42px 28px}
+  .foot{grid-template-columns:1fr;padding:56px 22px 28px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <div class="logo">LUMIÈRE<small>SKINCARE</small></div>
+    <div class="menu">
+      <a href="#" class="active">Home</a><a href="#shop">Shop</a><a href="#science">Our Science</a><a href="#reviews">About</a><a href="#visit">Contact</a>
+    </div>
+    <div class="icons">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+      <span class="bag"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M8.5 10V6a3.5 3.5 0 0 1 7 0v4"/></svg><i>0</i></span>
+    </div>
+  </nav>
+
+  <div class="ghost">LUMIÈRE</div>
+
+  <div class="hero-grid">
+    <div class="features">
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b9aef5" stroke-width="1.7"><path d="M12 3c3.5 4.2 6 7.6 6 11a6 6 0 1 1-12 0c0-3.4 2.5-6.8 6-11z"/></svg>
+        <div><h4>Deep Hydration</h4><p>Locks in lasting moisture for 72 hours</p></div>
+      </div>
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b9aef5" stroke-width="1.7"><path d="M12 3l1.8 5.6L19 10l-5.2 1.4L12 17l-1.8-5.6L5 10l5.2-1.4z"/></svg>
+        <div><h4>Natural Glow</h4><p>Visibly brighter, healthier-looking skin</p></div>
+      </div>
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b9aef5" stroke-width="1.7"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15zm0 0c3-6 7-10 12-12"/></svg>
+        <div><h4>Barrier Repair</h4><p>Nourishes and protects sensitive skin</p></div>
+      </div>
+    </div>
+
+    <div class="portrait"><div class="arch"><img src="assets/hero.jpg" alt="Woman with radiant glowing skin"></div></div>
+
+    <div class="copy">
+      <div class="eyebrow">DERMATOLOGIST FORMULATED</div>
+      <h1>Clinically proven <b>Glow</b> for calm, radiant skin.</h1>
+      <p>Clean, science-led formulas with nature's finest ingredients — designed to hydrate, repair, and bring out your skin's natural light.</p>
+      <a class="cta" href="#shop">Shop Collection <span>→</span></a>
+      <div class="trust">
+        <div><b>4.9★</b><span>12,400+ reviews</span></div>
+        <div><b>98%</b><span>saw brighter skin*</span></div>
+        <div><b>0%</b><span>fragrance &amp; parabens</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="concept-tag">UI/UX CONCEPT — BY RIYADREACTS</div>
+</header>
+
+<section id="shop">
+  <div class="sec-head">
+    <div><div class="eyebrow">THE COLLECTION</div><h2>Best sellers, loved<br>by real skin.</h2></div>
+    <p>Four-step ritual, zero guesswork. Every formula is vegan, cruelty-free and tested on sensitive skin.</p>
+  </div>
+  <div class="products">
+    <article class="card">
+      <div class="ph"><img src="assets/prod-serum.jpg" alt="Radiance serum dropper bottle with rose petals"></div>
+      <div class="bd"><span class="tag">STEP 01 · SERUM</span><h3>Radiance Renewal Serum</h3><p>15% niacinamide + rosehip for glass-skin glow in 14 days.</p>
+      <div class="row"><span class="price"><s>$58</s>$44</span><button class="add">Add to Bag</button></div></div>
+    </article>
+    <article class="card">
+      <div class="ph"><img src="assets/prod-oil.jpg" alt="Facial oil dropper over hand"></div>
+      <div class="bd"><span class="tag">STEP 02 · FACIAL OIL</span><h3>Midnight Repair Oil</h3><p>Squalane and bakuchiol that work while you sleep.</p>
+      <div class="row"><span class="price"><s>$64</s>$49</span><button class="add">Add to Bag</button></div></div>
+    </article>
+    <article class="card">
+      <div class="ph"><img src="assets/prod-cream.jpg" alt="Whipped moisture cream jar"></div>
+      <div class="bd"><span class="tag">STEP 03 · MOISTURISER</span><h3>Cloud Whip Cream</h3><p>Ceramide barrier cream with 72-hour deep hydration.</p>
+      <div class="row"><span class="price"><s>$52</s>$39</span><button class="add">Add to Bag</button></div></div>
+    </article>
+    <article class="card">
+      <div class="ph"><img src="assets/prod-ritual.jpg" alt="Evening ritual skincare set"></div>
+      <div class="bd"><span class="tag">THE SET · SAVE 30%</span><h3>Complete Glow Ritual</h3><p>Serum, oil and cream together — the full evening ritual.</p>
+      <div class="row"><span class="price"><s>$174</s>$119</span><button class="add">Add to Bag</button></div></div>
+    </article>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="science" id="science">
+    <div class="ph"><img src="assets/science.jpg" alt="Professional facial treatment"></div>
+    <div class="bd">
+      <div class="eyebrow">OUR SCIENCE</div>
+      <h2>Formulated with dermatologists. Proven on real skin.</h2>
+      <p>Every LUMIÈRE formula is clinically tested for 28 days on sensitive skin types, with results measured — not promised. No fragrance, no parabens, no empty claims.</p>
+      <div class="stats">
+        <div><b>98%</b><span>reported brighter, more even skin*</span></div>
+        <div><b>91%</b><span>saw calmer skin in 7 days*</span></div>
+        <div><b>72h</b><span>measured hydration after one use</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="sec-head">
+    <div><div class="eyebrow">REVIEWS</div><h2>12,400+ five-star<br>glow stories.</h2></div>
+    <p>Real routines, real results — shared by customers after 28 days.</p>
+  </div>
+  <div class="reviews">
+    <article class="review"><div class="stars">★★★★★</div><p>"My skin has never looked this calm. The serum faded my dark spots in three weeks — I stopped wearing foundation."</p>
+      <div class="who"><div class="avatar">S</div><div><b>Sarah M.</b><span>Verified buyer · Serum</span></div></div></article>
+    <article class="review"><div class="stars">★★★★★</div><p>"Sensitive skin approved. No stinging, no redness — just deep hydration that actually lasts through the day."</p>
+      <div class="who"><div class="avatar">A</div><div><b>Ayesha R.</b><span>Verified buyer · Cloud Whip</span></div></div></article>
+    <article class="review"><div class="stars">★★★★★</div><p>"The ritual set replaced five products on my shelf. Simple, beautiful, and my glow gets compliments daily."</p>
+      <div class="who"><div class="avatar">E</div><div><b>Emily T.</b><span>Verified buyer · Glow Ritual</span></div></div></article>
+  </div>
+</section>
+
+<footer id="visit">
+  <div class="foot">
+    <div>
+      <div class="logo">LUMIÈRE<small>SKINCARE</small></div>
+      <p>Science-led skincare for calm, radiant skin. Vegan, cruelty-free, dermatologist formulated.</p>
+    </div>
+    <div><h5>SHOP</h5><ul><li>Serums</li><li>Facial Oils</li><li>Moisturisers</li><li>Gift Sets</li></ul></div>
+    <div><h5>HELP</h5><ul><li>Shipping &amp; Returns</li><li>Skin Quiz</li><li>Track Order</li><li>FAQ</li></ul></div>
+    <div><h5>VISIT</h5><ul><li>Flagship Studio</li><li>Open Mon–Sat, 10am–8pm</li><li>hello@lumiere.example</li><li>Book a skin consult →</li></ul></div>
+  </div>
+  <div class="foot-bottom">© 2026 LUMIÈRE Skincare — UI/UX concept design by Riyadreacts. *28-day consumer perception study, 112 participants.</div>
+</footer>
+
+</body>
+</html>
